@@ -1,10 +1,10 @@
-# Using the Telemetry module and Rockets
+# Using the Telemetry Module and Rockets
 
 > **Warning**
-> Do not use this if you have already setup the Rockets before. It will completely reset them.
+> Do not use this if you have already set up the Rockets. It will completely reset them.
 
-Setup computer: first-time setup computer, will be replaced with the BBB later
-Base station computer: the mission control/base station computer
+- **Setup computer:** First-time setup computer, will be replaced with the comms controller later.
+- **Base station computer:** The mission control/base station computer.
 
 # Physical setup
 > The pod Rocket is denoted by a blue dot next to the ethernet port
@@ -14,9 +14,9 @@ Base station computer: the mission control/base station computer
 3. Plug in ethernet cable from laptop into LAN socket of adapter (for both laptops)
 4. Screw in antenna (for both Rockets)
 5. **Restart** both Rockets:
-  - Put sharp implement into reset hole with the Rockets **powered on** for 30 seconds
-  - Keeping the implemented in the reset hole, **power off** the Rocket (turn off the PoE adapter) and wait for 30 seconds
-  - Still keeping the implement in the reset hole, **power on** the Rocket (turn on the PoE adapter) and wait for 30 seconds
+   - Put sharp implement into reset hole with the Rockets **powered on** for 30 seconds
+   - Keeping the implement in the reset hole, **power off** the Rocket (turn off the PoE adapter) and wait for 30 seconds
+   - Still keeping the implement in the reset hole, **power on** the Rocket (turn on the PoE adapter) and wait for 30 seconds
 
 # Base-station
 ## Base-station computer
