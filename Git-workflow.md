@@ -33,6 +33,12 @@ e.g. to clone the hyped-2024 repo you run `git@github.com:Hyp-ed/hyped-2024.git`
 
 `git restore --staged <files>` - unstages added changes that have not yet been committed
 
+`git revert HEAD~<n>` - creates a new commit that undoes the previous `<n>` commits
+
+`git diff HEAD~<n>` - gives the difference between the head of the branch and the commit `<n>` commits ago
+
+(n.b. in each place I use `<HEAD~<n>>` you can also use a commit ID, which is found using `git log`)
+
 ## Danger zone
 These commands are fine to use if you haven't pushed the offending commits to github, if you have then you shouldn't use these
 
