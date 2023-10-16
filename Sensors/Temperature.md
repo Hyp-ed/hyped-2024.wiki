@@ -49,7 +49,7 @@ Next, you will get the information from the sensor, this can be done by typing t
 
 `i2cget -y 2 0x38 0x07`
 
-###The image below is an example of how it would look in the command line
+### The image below is an example of how it would look in the command line
 
 ![](https://github.com/HTTYDKing/Hypedextra/blob/a942607947bd6053a7c32dbc3ae3d8b3b3c08436/Tempuature%20Sensor%20set%20up.png)
 
