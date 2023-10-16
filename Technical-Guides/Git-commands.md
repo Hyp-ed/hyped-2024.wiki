@@ -45,3 +45,5 @@ These commands are fine to use if you haven't pushed the offending commits to gi
 `git reset HEAD~<n> --soft` - deletes last `<n>` commits from your branch, keeps the changes they made to files staged
 
 `git reset HEAD~<n> --hard` - deletes last `<n>` commits from your branch, and removes the changes to the files
+
+`git rebase -i` - interactive rebase, lets you change the historical commits on your branch. This has more options than I can document here, and if you use it you are responsible for the mess you make

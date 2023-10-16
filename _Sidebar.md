@@ -1,0 +1,29 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Hyp-ed/hyped-2024/assets/43144010/12892983-b036-4ec3-b624-1c997f85bf94">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Hyp-ed/hyped-2024/assets/43144010/54f3db17-be2b-4473-a963-b7d7d8c24a9a">
+  <img alt="The HYPED logo." style="margin:100px" src="[https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png](https://github.com/Hyp-ed/hyped-2024/assets/43144010/54f3db17-be2b-4473-a963-b7d7d8c24a9a)">
+</picture>
+
+* [Home](https://github.com/Hyp-ed/hyped-2024/wiki)
+* [How to add and edit pages on the wiki](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-add-and-edit-pages-on-the-wiki)
+* [Glossary](https://github.com/Hyp-ed/hyped-2024/wiki/Glossary)
+* Admin
+  * [PRs & Code reviews](https://github.com/Hyp-ed/hyped-2024/wiki/Admin/Pull-requests-&-Code-reviews)
+  * [Using Slack](https://github.com/Hyp-ed/hyped-2024/wiki/Admin/Using-Slack)
+* Projects & Subsystems
+  * [Motors and Levitation](https://github.com/Hyp-ed/hyped-2024/wiki/Motors-and-Levitation/Motors-and-Levitation)
+  * [Navigation](https://github.com/Hyp-ed/hyped-2024/wiki/Navigation/Navigation)
+  * [Sensors](https://github.com/Hyp-ed/hyped-2024/wiki/Sensors/Sensors)
+  * [State Machine](https://github.com/Hyp-ed/hyped-2024/wiki/State-Machine/State-Machine)
+  * [Telemetry](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry/Telemetry)
+    * [How to set up the rockets](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry/How-to-Set-Up-the-Telemetry-Rockets)
+    * [Telemetry resources](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry/Telemetry-Resources)
+* Technical Guides
+  * Git
+    * [Git commands](https://github.com/Hyp-ed/hyped-2024/wiki/Technical-Guides/Git-workflow)
+    * [Using git and GitHub](https://github.com/Hyp-ed/hyped-2024/wiki/Technical-Guides/Using-git-and-GitHub)
+  * C++
+    * [Getting started](https://github.com/Hyp-ed/hyped-2024/wiki/Technical-Guides/CPP-Getting-Started)
+    * [Modern C++](https://github.com/Hyp-ed/hyped-2024/wiki/Technical-Guides/Modern-CPP)
+  * Testing
+  * Build system
