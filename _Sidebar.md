@@ -20,10 +20,10 @@
     * [Telemetry resources](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-Resources)
 * Technical Guides
   * Git
-    * [Git commands](https://github.com/Hyp-ed/hyped-2024/wiki/Git-workflow)
+    * [Git commands](https://github.com/Hyp-ed/hyped-2024/wiki/Git-commands)
     * [Using git and GitHub](https://github.com/Hyp-ed/hyped-2024/wiki/Using-git-and-GitHub)
   * C++
-    * [Getting started](https://github.com/Hyp-ed/hyped-2024/wiki/CPP-Getting-Started)
+    * [Getting started with C++](https://github.com/Hyp-ed/hyped-2024/wiki/CPP-Getting-Started)
     * [Modern C++](https://github.com/Hyp-ed/hyped-2024/wiki/Modern-CPP)
   * Testing
   * Build system
