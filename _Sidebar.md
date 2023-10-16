@@ -8,22 +8,22 @@
 * [How to add and edit pages on the wiki](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-add-and-edit-pages-on-the-wiki)
 * [Glossary](https://github.com/Hyp-ed/hyped-2024/wiki/Glossary)
 * Admin
-  * [PRs & Code reviews](https://github.com/Hyp-ed/hyped-2024/wiki/Admin/Pull-requests-&-Code-reviews)
-  * [Using Slack](https://github.com/Hyp-ed/hyped-2024/wiki/Admin/Using-Slack)
+  * [PRs & Code reviews](https://github.com/Hyp-ed/hyped-2024/wiki/Pull-requests-&-Code-reviews)
+  * [Using Slack](https://github.com/Hyp-ed/hyped-2024/wiki/Using-Slack)
 * Projects & Subsystems
-  * [Motors and Levitation](https://github.com/Hyp-ed/hyped-2024/wiki/Motors-and-Levitation/Motors-and-Levitation)
-  * [Navigation](https://github.com/Hyp-ed/hyped-2024/wiki/Navigation/Navigation)
-  * [Sensors](https://github.com/Hyp-ed/hyped-2024/wiki/Sensors/Sensors)
-  * [State Machine](https://github.com/Hyp-ed/hyped-2024/wiki/State-Machine/State-Machine)
-  * [Telemetry](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry/Telemetry)
-    * [How to set up the rockets](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry/How-to-Set-Up-the-Telemetry-Rockets)
-    * [Telemetry resources](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry/Telemetry-Resources)
+  * [Motors and Levitation](https://github.com/Hyp-ed/hyped-2024/wiki/Motors-and-Levitation)
+  * [Navigation](https://github.com/Hyp-ed/hyped-2024/wiki/Navigation)
+  * [Sensors](https://github.com/Hyp-ed/hyped-2024/wiki/Sensors)
+  * [State Machine](https://github.com/Hyp-ed/hyped-2024/wiki/State-Machine)
+  * [Telemetry](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry)
+    * [How to set up the rockets](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-Set-Up-the-Telemetry-Rockets)
+    * [Telemetry resources](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-Resources)
 * Technical Guides
   * Git
-    * [Git commands](https://github.com/Hyp-ed/hyped-2024/wiki/Technical-Guides/Git-workflow)
-    * [Using git and GitHub](https://github.com/Hyp-ed/hyped-2024/wiki/Technical-Guides/Using-git-and-GitHub)
+    * [Git commands](https://github.com/Hyp-ed/hyped-2024/wiki/Git-workflow)
+    * [Using git and GitHub](https://github.com/Hyp-ed/hyped-2024/wiki/Using-git-and-GitHub)
   * C++
-    * [Getting started](https://github.com/Hyp-ed/hyped-2024/wiki/Technical-Guides/CPP-Getting-Started)
-    * [Modern C++](https://github.com/Hyp-ed/hyped-2024/wiki/Technical-Guides/Modern-CPP)
+    * [Getting started](https://github.com/Hyp-ed/hyped-2024/wiki/CPP-Getting-Started)
+    * [Modern C++](https://github.com/Hyp-ed/hyped-2024/wiki/Modern-CPP)
   * Testing
   * Build system
