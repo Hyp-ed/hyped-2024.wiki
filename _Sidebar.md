@@ -12,8 +12,12 @@
   * [Using Slack](https://github.com/Hyp-ed/hyped-2024/wiki/Using-Slack)
 * Projects & Subsystems
   * [Motors and Levitation](https://github.com/Hyp-ed/hyped-2024/wiki/Motors-and-Levitation)
+    * [Using CAN in code](https://github.com/Hyp-ed/hyped-2024/wiki/Using-CAN-within-HYPED-2024-code)
+    * [CAN on BBB](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-get-a-CAN-connection-between-2-or-more-BBBs)
   * [Navigation](https://github.com/Hyp-ed/hyped-2024/wiki/Navigation)
   * [Sensors](https://github.com/Hyp-ed/hyped-2024/wiki/Sensors)
+    * [Accelorometer](https://github.com/Hyp-ed/hyped-2024/wiki/Accelerometer)
+    * [Temperature](https://github.com/Hyp-ed/hyped-2024/wiki/Temperature)
   * [State Machine](https://github.com/Hyp-ed/hyped-2024/wiki/State-Machine)
   * [Telemetry](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry)
     * [How to set up the rockets](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-Set-Up-the-Telemetry-Rockets)
