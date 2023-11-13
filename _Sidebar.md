@@ -19,7 +19,7 @@
     * [Accelorometer](https://github.com/Hyp-ed/hyped-2024/wiki/Accelerometer)
     * [Temperature](https://github.com/Hyp-ed/hyped-2024/wiki/Temperature)
   * [State Machine](https://github.com/Hyp-ed/hyped-2024/wiki/State-Machine)
-    *[Mqtt Wrapper](https://github.com/Hyp-ed/hyped-2024/wiki/MQTT-Wrapper-Guide)
+    * [Mqtt Wrapper](https://github.com/Hyp-ed/hyped-2024/wiki/MQTT-Wrapper-Guide)
   * [Telemetry](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry)
     * [How to set up the rockets](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-Set-Up-the-Telemetry-Rockets)
     * [Telemetry resources](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-Resources)
