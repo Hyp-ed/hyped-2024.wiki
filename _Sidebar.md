@@ -31,4 +31,5 @@
     * [Getting started with C++](https://github.com/Hyp-ed/hyped-2024/wiki/CPP-Getting-Started)
     * [Modern C++](https://github.com/Hyp-ed/hyped-2024/wiki/Modern-CPP)
   * Testing
+    * [Debug REPL](https://github.com/Hyp-ed/hyped-2024/wiki/Debug-REPL)
   * Build system
