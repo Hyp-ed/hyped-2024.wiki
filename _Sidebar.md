@@ -33,3 +33,5 @@
   * Testing
     * [Debug REPL](https://github.com/Hyp-ed/hyped-2024/wiki/Debug-REPL)
   * Build system
+* Work In Progress
+  * [STM32 workflow](https://github.com/Hyp-ed/hyped-2024/wiki/STM32-workflow)
