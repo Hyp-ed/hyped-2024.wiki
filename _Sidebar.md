@@ -32,6 +32,7 @@
     * [Modern C++](https://github.com/Hyp-ed/hyped-2024/wiki/Modern-CPP)
   * Testing
     * [Debug REPL](https://github.com/Hyp-ed/hyped-2024/wiki/Debug-REPL)
+    * [Raspberry Pi Setup](https://github.com/Hyp-ed/hyped-2024/wiki/Raspberry-Pi-Setup)
   * Build system
 * Work In Progress
   * [STM32 workflow](https://github.com/Hyp-ed/hyped-2024/wiki/STM32-workflow)
