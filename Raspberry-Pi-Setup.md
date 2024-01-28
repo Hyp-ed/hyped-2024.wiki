@@ -1,5 +1,7 @@
 > This setup was devised during the January 2024 Hackathon. As such, this is almost certainly not the best method of setting up a Pi for use with our code. Once a more formal method has been devised, this page should be updated.
 
+> TODO: Find a better way to set up the Pis for connections. Currently, every time someone wants to connect to the Pi, they either have to change the Wifi config settings on the SD card by mounting the card on Linux, or reflash the entire card if they can't do that. Current idea is to have the Pi broadcast its own hotspot which can then be connected to from a laptop and then connections can be established with `ssh hyped@hyped.local`.
+
 To set up a Raspberry Pi 4b for use in testing, you will need a mobile device which can produce a hotspot (or access to any other wireless network, other than eduroam, which supports 2.4GHz connections; if you can get it to work on eduroam though, nice work):
 - Download and install the Raspberry Pi Imager: https://www.raspberrypi.com/software/
 - Insert an SD card and select _Raspberry Pi OS Lite (64-bit)_ for installing
