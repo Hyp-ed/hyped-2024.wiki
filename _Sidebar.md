@@ -25,6 +25,7 @@
   * [Telemetry](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry)
     * [How to set up the rockets](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-Set-Up-the-Telemetry-Rockets)
     * [Telemetry resources](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-Resources)
+    * [State Machine Diagram](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-State-Machine-Diagram)
 * Technical Guides
   * Git
     * [Git commands](https://github.com/Hyp-ed/hyped-2024/wiki/Git-commands)
