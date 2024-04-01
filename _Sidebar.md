@@ -21,6 +21,7 @@
   * [Infrastructure](https://github.com/Hyp-ed/hyped-2024/wiki/Infrastructure)
     * [MQTT Wrapper](https://github.com/Hyp-ed/hyped-2024/wiki/MQTT-Wrapper-Guide)
     * [Example node](https://github.com/Hyp-ed/hyped-2024/wiki/Example-MQTT-node)
+    * [Docker workflows](https://github.com/Hyp-ed/hyped-2024/wiki/Docker-Workflows)
   * [Telemetry](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry)
     * [How to set up the rockets](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-Set-Up-the-Telemetry-Rockets)
     * [Telemetry resources](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-Resources)
