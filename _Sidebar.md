@@ -23,6 +23,8 @@
     * [Example node](https://github.com/Hyp-ed/hyped-2024/wiki/Example-MQTT-node)
     * [Docker workflows](https://github.com/Hyp-ed/hyped-2024/wiki/Docker-Workflows)
   * [Telemetry](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry)
+    * [What is Telemetry?](https://github.com/Hyp-ed/hyped-2024/wiki/What-is-Telemetry%3F)
+    * [Telemetry Development](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-Development)
     * [How to set up the rockets](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-Set-Up-the-Telemetry-Rockets)
     * [Telemetry resources](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-Resources)
     * [State Machine Diagram](https://github.com/Hyp-ed/hyped-2024/wiki/Telemetry-State-Machine-Diagram)
