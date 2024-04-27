@@ -8,6 +8,17 @@ Telemetry can be run simply using the command:
 ./telemetry.sh dev -b -m
 ```
 
+The usage for this script is:
+
+```
+./telemetry.sh <pnpm_script> [OPTIONS]
+
+Options:
+-h, --help              Display this help message
+-b, --build             Build the docker image before running the container
+-m, --with-mqtt-broker  Run the MQTT broker along with the container
+```
+
 ## Without Docker
 
 Alternatively, if you want to run without Docker you can follow these steps to install everything required:
@@ -34,6 +45,21 @@ To run the full Telemetry system, you will also need InfluxDB and an MQTT broker
 * We recommend Mosquitto as an MQTT broker, which can be downloaded from https://mosquitto.org/download/.
 
 The above tools are also available as Docker images: [mosquitto](https://hub.docker.com/_/eclipse-mosquitto), [influxdb](https://hub.docker.com/_/influxdb).
+
+For Mosquitto, the following config file `mosquitto.conf` is needed:
+
+```
+# mqtt protocol
+listener 1883
+protocol mqtt
+
+# websockets protocol (for GUI)
+listener 8080
+protocol websockets
+allow_anonymous true
+```
+
+To use this config file, run mosquitto with the following argument `-c <path to moquitto.conf>`.
 
 # Development Environment
 
