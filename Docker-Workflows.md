@@ -16,6 +16,14 @@ This must be executed in the same directory as the Dockerfile. If the Dockerfile
 
 To run an image, use the `Docker run` command. Examples of how to run interactive/non-interactive containers as well as mounting folders into the container can be found in the `docker.sh` file.
 
+## Cross-Compile Usage Notes
+Before cross compiling, you must ensure the correct emulators are installed for the target architecture. This can be done by running the following commands:
+```
+docker run --privileged --rm tonistiigi/binfmt --install all
+docker run --privileged --rm tonistiigi/binfmt --install arm64,riscv64,arm
+```
+For more info, see [here](https://docs.docker.com/build/building/multi-platform/).
+
 ## Maintaining
 To add dependencies to the Docker container, simply add them to the list of `apt` installs carried out in the Dockerfile. For these to be included the image will need to be rebuilt. You can also build from source in the Dockerfile if the dependency is not available through apt (as done with PahoMQTT C++). 
 
