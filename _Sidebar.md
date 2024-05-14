@@ -14,6 +14,7 @@
   * [Motors and Levitation](https://github.com/Hyp-ed/hyped-2024/wiki/Motors-and-Levitation)
     * [Using CAN in code](https://github.com/Hyp-ed/hyped-2024/wiki/Using-CAN-within-HYPED-2024-code)
     * [CAN on BBB](https://github.com/Hyp-ed/hyped-2024/wiki/How-to-get-a-CAN-connection-between-2-or-more-BBBs)
+    * [PWM reference wave frequency maths](https://github.com/Hyp-ed/hyped-2024/wiki/Smooth-waves-when-changing-frequency-in-Vector-Control)
   * [Navigation](https://github.com/Hyp-ed/hyped-2024/wiki/Navigation)
   * [Sensors](https://github.com/Hyp-ed/hyped-2024/wiki/Sensors)
     * [Accelorometer](https://github.com/Hyp-ed/hyped-2024/wiki/Accelerometer)
